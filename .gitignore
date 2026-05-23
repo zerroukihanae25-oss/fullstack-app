@@ -1,3 +1,11 @@
-node_modules
-.env
-build
+{
+  "$schema": "https://railway.app/railway.schema.json",
+  "build": {
+    "builder": "NIXPACKS",
+    "buildCommand": "cd backend && npm install"
+  },
+  "deploy": {
+    "startCommand": "cd backend && node server.js",
+    "restartPolicyType": "ON_FAILURE"
+  }
+}
